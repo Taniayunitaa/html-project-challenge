@@ -57,7 +57,7 @@ The main requirements of this challenge include:
 1. Clone this repository
 
 ```bash
-git clone https://github.com/username/single-page-cv.git
+git clone https://github.com/Taniayunitaa/single-page-cv.git
 ```
 
 2. Navigate to the project directory
